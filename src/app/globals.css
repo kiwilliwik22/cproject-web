@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-obsidian: #000000;
+  --fg-primary: #dcdcdc;
+  --fg-ghost: #242424;
+  --fg-muted: #7d7d7d;
+  --accent-bronze: #a8743e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #000000;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.perspective-stage {
+  perspective: 1400px;
+  transform-style: preserve-3d;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.headline-line-primary {
+  font-size: clamp(2.15rem, 10.4vw, 11.2rem);
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+  font-weight: 500;
+  color: #f4f4f4;
+  text-shadow: 0 6px 32px rgba(0, 0, 0, 0.88), 0 1px 10px rgba(0, 0, 0, 0.8);
+}
+
+.headline-line-ghost {
+  font-size: clamp(2.55rem, 12.4vw, 13.2rem);
+  line-height: 0.84;
+  letter-spacing: -0.055em;
+  font-weight: 500;
+  color: rgba(235, 238, 245, 0.56);
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.12);
+  text-shadow: 0 6px 32px rgba(0, 0, 0, 0.92), 0 1px 10px rgba(0, 0, 0, 0.85);
+  transition: color 350ms ease;
+}
+
+.headline-dash {
+  display: inline-block;
+  width: clamp(1.4rem, 4.8vw, 5.2rem);
+  height: clamp(0.28rem, 0.85vw, 0.92rem);
+  background-color: #dcdcdc;
+  vertical-align: middle;
+  transform: translateY(-0.08em);
+  flex-shrink: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-editorial-in {
+  animation: fadeInUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes tcgExpandedFloat {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotateZ(0deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotateZ(0.6deg);
+  }
+}
+
+.tcg-expanded-float {
+  animation: tcgExpandedFloat 4.2s ease-in-out infinite;
+}
+
+@keyframes discoveryHoverFloat {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+.discovery-hover-float {
+  animation: discoveryHoverFloat 3.6s ease-in-out infinite;
+}
