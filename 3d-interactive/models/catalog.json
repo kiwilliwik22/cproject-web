@@ -1,0 +1,50 @@
+[
+  {
+    "id": "graha-taman-bintaro",
+    "name": "Club House Graha Taman Bintaro",
+    "subtitle": "Pendopo tropis, area kolam renang & lanskap palem (23 tekstur)",
+    "format": "blend",
+    "sourceBlend": "Club House Graha Taman Bintaro/Layout.blend",
+    "file": "graha-taman-bintaro.enc",
+    "metaFile": "graha-taman-bintaro.meta.enc",
+    "defaultFloorY": 0,
+    "encrypted": true,
+    "sizeBytes": 12173532
+  },
+  {
+    "id": "emerald-club-house",
+    "name": "Emerald Club House",
+    "subtitle": "Fasad batu slate, deck kolam utama & kids pool (11 tekstur)",
+    "format": "blend",
+    "sourceBlend": "Emerald Club House/layout.blend",
+    "file": "emerald-club-house.enc",
+    "metaFile": "emerald-club-house.meta.enc",
+    "defaultFloorY": 0,
+    "encrypted": true,
+    "sizeBytes": 2935552
+  },
+  {
+    "id": "puri-club-house",
+    "name": "Puri Club House",
+    "subtitle": "Area deck paver, koridor gangway & kolam renang (16 tekstur)",
+    "format": "blend",
+    "sourceBlend": "Puri Club House/Layout.blend",
+    "file": "puri-club-house.enc",
+    "metaFile": "puri-club-house.meta.enc",
+    "defaultFloorY": 0,
+    "encrypted": true,
+    "sizeBytes": 8520632
+  },
+  {
+    "id": "driving-range-bintaro",
+    "name": "Driving Range Bintaro",
+    "subtitle": "Kanopi bay hitting turf, concourse & lapangan range (30 material PBR)",
+    "format": "blend",
+    "sourceBlend": "Driving Range Bintaro/Layout-acuan dwg.blend",
+    "file": "driving-range-bintaro.enc",
+    "metaFile": "driving-range-bintaro.meta.enc",
+    "defaultFloorY": 0,
+    "encrypted": true,
+    "sizeBytes": 2233684
+  }
+]

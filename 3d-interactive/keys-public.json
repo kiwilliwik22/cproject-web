@@ -1,0 +1,197 @@
+{
+  "version": 2,
+  "encrypted": true,
+  "salt": "d7470e29e22180fdf480b7db558f679a",
+  "durationDaysDefault": 7,
+  "keys": [
+    {
+      "id": "MASTER",
+      "hash": "a61d3124ed278973e1fbc5e4f21aff257b9f770f1730f02723b815c93e4e4f46",
+      "durationDays": 20000,
+      "kdfIterations": 120000,
+      "kdfSalt": "tSTjg9xcYSaKcTWcNPVsEQ==",
+      "wrapIv": "mT58GNKKsAHNxzjO",
+      "wrappedDek": "dxH2TFDcts2SwRkNwSi+8/jeR//U53M7wQ2DeapO5SmOp2eB7cjBlL4Q6YfTqDio"
+    },
+    {
+      "id": "KEY-01",
+      "hash": "8e5f95d5c5d0004b861a2bb92fc11c34980c911dfc750365a9b1f3ca9a50f4ca",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "+bIbBfvEarMGeexT9wHThQ==",
+      "wrapIv": "0NJ7K6DrtkzVfl3J",
+      "wrappedDek": "JV1pKA/3/S1EW2uyg37K2ScNScg/Mg3WU70jPCbiD6LxvjH0Ln8b7dMIMGsMwAZG"
+    },
+    {
+      "id": "KEY-02",
+      "hash": "ef7e8cf125eb342d31a79da6dabbe6e8537421ca3051288a0f3a4aacd8a9ee4e",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "fMYLG7qAQ5XVrq4ur4x+Bg==",
+      "wrapIv": "IrQ5o46l4z05JtDB",
+      "wrappedDek": "4Hmlj/w45XztWM7ILxrulfhe2JjP5OtKKpVCslmICI1ddLP/7QMPR+Doja/Dtz8H"
+    },
+    {
+      "id": "KEY-03",
+      "hash": "72df766d7c9a021e2b00345945092f8ee5969358417b25ba8f5bd6bc32f5b10f",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "DzOwlgRTpxP7V+VGjj3NKA==",
+      "wrapIv": "3sdfXyzKJzY+ftIc",
+      "wrappedDek": "IxnSPVDGnfsK6qpnQi0nZbkHs2lB7zOf5yfihzp0+xuVDhGtsRd5H0/zrzNGNEkb"
+    },
+    {
+      "id": "KEY-04",
+      "hash": "fb62166bb8be58aa459febd99607ba36550a1f71873a635bdc4aa329ff5a6986",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "iSm8zhFUuOeyjdgafTPghg==",
+      "wrapIv": "fsRnJ8yvOtYZEYgT",
+      "wrappedDek": "g5I9Mkd5z8b/dV/L7hKDtxsw3aJd2EUH2ebuxKfaTh38CrWMAFXLJL8zem5T8a89"
+    },
+    {
+      "id": "KEY-05",
+      "hash": "052d6c7ce2b34baa0f72acd689f83154507ef2ad3af41f258d00bc73ace748ad",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "IxQQQ4BrDltHpf6oeqkW0g==",
+      "wrapIv": "h6JKNJhSzw6p3Fay",
+      "wrappedDek": "aDoyipoQPLLe7hTWOh/+uQ5GTk5KP3lWjexgX5GbPUEf/BayKy/o42nxzf4Gqb/e"
+    },
+    {
+      "id": "KEY-06",
+      "hash": "b42171d2ca34e52dfd6e55a49ddcd46bf19f673227af48b75745d2c439d83f98",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "cjRh8Nr/qzdix4zfPVV8HA==",
+      "wrapIv": "Bi4WsbMJEO6GonCE",
+      "wrappedDek": "ioNO6SyGgJPFBb/4FvNKuCoLHVJOi3jU+KsuGDsqLQba9eiFjbstXxO2z0U3M2E0"
+    },
+    {
+      "id": "KEY-07",
+      "hash": "fe71193341648db15e03b11c9919e8df3eba7779febe1630f1a652f5601307cc",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "q1pmkn1ilrcFIqj/Bhu+MQ==",
+      "wrapIv": "Yth1qXH0kzGbj7MR",
+      "wrappedDek": "P2nO2niCjFw68mlBipxjkQS4FzudSMMvtrYRLKMghHWcyPLa0AikXsviNIE4BYJe"
+    },
+    {
+      "id": "KEY-08",
+      "hash": "55d9509e7d2b4b4408523737751bb488206749cc14e93e9262fc492653acacbd",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "5nqtlwoOcyFzhCvd8qiD0g==",
+      "wrapIv": "4lPbug+vpxINq+6f",
+      "wrappedDek": "kJb1zlTvraz3A2qpz+NQ3mL57f8e7AkYDIbyTtn7Vz9Wc/SBvGXb5UHzs3Ts2sCb"
+    },
+    {
+      "id": "KEY-09",
+      "hash": "f2f7e47b5f86c2ddf395afa54d710119ada23cb592f7ad619eb6a05cb7cf9981",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "cnJkh5zVoXtQxkRExkiOsw==",
+      "wrapIv": "JqtZrBC4Y6HJe+mY",
+      "wrappedDek": "Oa/ymgFXFx/oLB8dki4MxaRengk9PuZSwxqm/Nj08FbIlD6BdQOqAlnffXXdIeCw"
+    },
+    {
+      "id": "KEY-10",
+      "hash": "bf6c4c728d77f64c8b1f4a71ee2e7bea3c54cdc11f391b9ff87aa2ddd81bf96a",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "tJViuuKBT8pHO6zNUtMYtw==",
+      "wrapIv": "gZEzW84G89mZmXDX",
+      "wrappedDek": "oKxkv0tatUoN1Kn9Fw4ayKqF3LDPZ6LOFJJ1b0BUrKsGSwMICVt3K0q4m2JRpj27"
+    },
+    {
+      "id": "KEY-11",
+      "hash": "acc93095ecaefa559dfc97fcce2efe57c2bfb42b9e24242ed4da48f29e258fd7",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "3hRUirQnH04Kg4fYXjXcqA==",
+      "wrapIv": "d8hFuz+BfGhu30rP",
+      "wrappedDek": "3ya9+cj4GI6vIMEP8oYShHRouMzj2j6LIzuG33znzvfh7xTRJNm++nj3it12FwP2"
+    },
+    {
+      "id": "KEY-12",
+      "hash": "cf01e4d7a2a7ea5ad131868db898e3358c3df255eab5c03872fbcf4bedf8bdee",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "Np8Na9je0peFh6x8yZvlbw==",
+      "wrapIv": "FQlxvHBG8qwsqXRE",
+      "wrappedDek": "ccK5ISoX5kn6JdfKU/OPq2VwZW7cfNXMgjxcw5ubFCqci1lcfn/AFFvCKJ5sbWaz"
+    },
+    {
+      "id": "KEY-13",
+      "hash": "cb70d0a96b5385f275a88feb3ad093b6b6e026053c9e3901466b7f5ee4d23a07",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "QvyNSj4TjJZywa1kfwwTCA==",
+      "wrapIv": "Kqhzl/US7Q0a9/Vt",
+      "wrappedDek": "uR6+GeKPu3jA87JTf5RaS+tcd3Q5sCAFcRR+a/THxa5mr2YzwSLuCHNIex4hDkgp"
+    },
+    {
+      "id": "KEY-14",
+      "hash": "6000d92e18eee38c0dfad091797a56ac2d403a7965c62bccc6909b4572b756ff",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "GNvaBiE8/u/nfXtwEXoXUw==",
+      "wrapIv": "7q8OoGCWqgtXDwCE",
+      "wrappedDek": "O/qZUvC57/U0tFoCRqEH9H9bt95mmPqcx9HG6aZxtzIybiAezzEIjNK/n7wVNT00"
+    },
+    {
+      "id": "KEY-15",
+      "hash": "92bf324e26976b5ca0096fb2593dff366e3b95a776e57c183e539d992d40c291",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "3IskoQ7+9+9xQxnxp4xpQQ==",
+      "wrapIv": "ODdzAJhMtV+RAn6p",
+      "wrappedDek": "RrJpK4QgTZhDNnoPRMIAblhfunaTLGYrclXqBvHXGBbW58mJiMtZxDHPvcG27ZK5"
+    },
+    {
+      "id": "KEY-16",
+      "hash": "f2cedf42684322b6fc6df64a0f27b684e04744f6a1b2781d1904e1e54d44b578",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "5yh0AjdT3yFQtzIF1JTUzQ==",
+      "wrapIv": "QCJ5tDUqSc5QvnV6",
+      "wrappedDek": "1Wg0S9QDrvIgd+ObELzGZfMrwiOo03+81200xXJGOJWbe+xE7KV2cbdcf7Xz16eT"
+    },
+    {
+      "id": "KEY-17",
+      "hash": "ae536118e3b30bd86a077d1f6dd345f27d071ed4b9f40c91709d1ee2350a6adc",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "tW+jFSpl7lX/ERTMD6K42w==",
+      "wrapIv": "cYRGUqh1t3mz8f59",
+      "wrappedDek": "Y6SEv2Q06jDWK9wOT1L0pYi2KMEj032Je0EM/uKVigrGfWO7Qx7AXdHcOUT4HzzH"
+    },
+    {
+      "id": "KEY-18",
+      "hash": "bd4b203a60cc0ad1ee62867e4653f55fff06421507453bb5e14af8bbb93052c6",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "aSBiYwGEh5vzmzG/Hapb2g==",
+      "wrapIv": "Ww8U3+KFj2zPKfQ7",
+      "wrappedDek": "RHxys++tnVb/yfVJc0/h8Ut0pLJ/BPSk7U4uU2ZBxEe5YXfbhU/VwWaa65UDGDzL"
+    },
+    {
+      "id": "KEY-19",
+      "hash": "89f4cebb8b3d96ef697edde76d29d0bb9a53938cdab4c5d4b2ce6ad877a964eb",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "OxESL0nUIDL0Df4p/Bm9bg==",
+      "wrapIv": "KJy9TxgK1jKzZlAt",
+      "wrappedDek": "UlK3T/w1X188ydm53hA0kxdKz4WEr8/4ihbMnSLA9WKfDUp3kuf01oBO/gzfZAZd"
+    },
+    {
+      "id": "KEY-20",
+      "hash": "d9bfeba340b940684caf67596f3a8321d685411ef11c94669b807c25200584f2",
+      "durationDays": 7,
+      "kdfIterations": 120000,
+      "kdfSalt": "CAVfuxDXvK9k+1abwr4K+w==",
+      "wrapIv": "za2UK46WnRBGo3pm",
+      "wrappedDek": "tjyxvncaKDVIu1L/UWlJDx1GPuVeX8Gg0tEn/SIrdbQj+0qVB2DLe4onrwnOWdou"
+    }
+  ]
+}
